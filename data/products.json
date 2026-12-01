@@ -294,7 +294,7 @@
     "couponType": null,
     "prime": false,
     "reconditionne": false,
-    "raisonDesactivation": "manuel",
+    "raisonDesactivation": "surveille",
     "desactiveLe": "2026-12-01"
   },
   {
@@ -381,7 +381,7 @@
     "lienVerifieLe": "2026-12-01",
     "translationVerified": true,
     "translationVerifiedLe": "2026-06-08",
-    "raisonDesactivation": "manuel",
+    "raisonDesactivation": "surveille",
     "desactiveLe": "2026-12-01",
     "coupon": null,
     "couponType": null,
