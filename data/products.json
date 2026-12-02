@@ -2457,7 +2457,7 @@
     "shortDescription_es": "El Tartarus V2 es para ti si quieres mantener tu mano izquierda libre de cualquier acción sin monopolizar un teclado completo. Sus 32 teclas méka totalmente programables —con Hypershift para duplicar los comandos accesibles— te brindan un control formidable tanto en gaming como en creación. El pad direccional de 8 vías añade movimientos naturales y precisos, mientras que el reposamuñecas acolchado mantiene tu mano cómoda durante largos periodos. Y con Razer Chroma RGB sincronizado en 16,8 millones de colores, tu setup brilla exactamente como tú quieras.",
     "shortDescription_ar": "إن Tartarus V2 مصمم لك إذا كنت ترغب في إبقاء يدك اليسرى حرة من أي إجراء دون الاستحواذ على لوحة مفاتيح كاملة. توفر لك مفاتيح méka الـ 32 القابلة للبرمجة بالكامل —مع تقنية Hypershift لمضاعفة الأوامر المتاحة— تحكماً هائلاً في كل من الألعاب والإبداع. تضيف لوحة الاتجاهات ذات الـ 8 اتجاهات حركات طبيعية ودقيقة، بينما يحافظ مسند المعصم المبطن على راحة يدك لفترات طويلة. ومع Razer Chroma RGB المتزامن عبر 16.8 مليون لون، سيتألق جهازك تماماً كما تريد.",
     "shortDescription_zh": "如果你想在不占用完整键盘的情况下让左手保持灵活，Tartarus V2 是你的理想之选。其 32 个完全可编程的 méka 按键 —配合 Hypershift 功能可使可用指令翻倍— 在游戏和创作中都能为你提供强大的控制力。8 向方向键增加了自然且精准的移动感，而加厚软垫掌托则能确保长时间使用的舒适度。配合支持 1680 万色的 Razer Chroma RGB 同步技术，你的设备将呈现出你想要的绚丽光效。",
-    "translationVerified": false,
+    "translationVerified": true,
     "translationVerifiedLe": "2026-12-02",
     "raisonDesactivation": null,
     "desactiveLe": null
@@ -2485,9 +2485,10 @@
     "shortDescription_es": "Este soporte mecánico de estilo cyberpunk transforma tu escritorio en una verdadera decoración de juego futurista. Diseñado para alojar mandos de PS4, PS5, Xbox, Switch y muchos otros, mantiene tu mando en su lugar gracias a una base pesada antideslizante y una construcción robusta de vinilo. En su tono plateado, funciona tanto como pieza de colección como accesorio funcional para mantener tu espacio de juego bien organizado. Un regalo original e impactante para cualquier gamer o coleccionista que ame los setups que destacan.",
     "shortDescription_ar": "يحول هذا الحامل الميكانيكي بنمط cyberpunk مكتبك إلى ديكور ألعاب مستقبلي حقيقي. مصمم لاستيعاب وحدات تحكم PS4 وPS5 وXbox وSwitch وغيرها الكثير، فهو يحافظ على وحدة التحكم في مكانها بفضل قاعدة ثقيلة مضادة للانزلاق وهيكل متين من الفينيل. بلونه الفضي، يعمل كقطعة مقتنيات وكملحق عملي للحفاظ على تنظيم مساحة الألعاب الخاصة بك. هدية مبتكرة ومؤثرة لأي لاعب أو جامع يحب الإعدادات التي تميزه عن الآخرين.",
     "shortDescription_zh": "这款赛博朋克风格的机械支架将您的桌面变为真正的未来主义游戏装饰。专为放置 PS4、PS5、Xbox、Switch 等多种手柄而设计，凭借防滑加重底座和坚固的乙烯基结构，可确保您的手柄稳固就位。其银色调既是收藏品，也是保持游戏空间井然有序的实用配件。对于任何喜爱独特配置的游戏玩家或收藏家来说，这都是一份创意十足且令人印象深刻的礼物。",
-    "translationVerified": false,
+    "translationVerified": true,
     "raisonDesactivation": null,
-    "desactiveLe": null
+    "desactiveLe": null,
+    "translationVerifiedLe": "2026-12-02"
   },
   {
     "actif": true,
@@ -2512,8 +2513,9 @@
     "shortDescription_es": "¿Quieres un setup de juego con personalidad? Este soporte con diseño gótico cyberpunk y su motivo de calavera y esqueleto ultra detallado transforma tu escritorio en una auténtica guarida de jugador. Permite alojar tanto tu mando como tus auriculares, para que todo esté al alcance de la mano sin que estorbe por todas partes. También es un regalo realmente fuera de lo común para el gamer de tu vida.",
     "shortDescription_ar": "هل تريد إعداد ألعاب يتمتع بشخصية قوية؟ هذا الحامل بتصميم غوثيك سايبربانك مع نمط الجمجمة والهيكل العظمي فائق التفاصيل يحول مكتبك إلى عرين حقيقي للاعب. إنه يستوعب كل من وحدة التحكم وسماعة الرأس الخاصة بك، ليبقى كل شيء في متناول اليد دون أن يبعثر في أي مكان. كما أنه هدية غير تقليدية حقاً للاعب في حياتك.",
     "shortDescription_zh": "想要一个有个性的游戏配置吗？这款采用赛博朋克哥特式设计的支架，拥有超精细的骷髅与骨骼图案，能将你的桌面变成真正的玩家巢穴。它可同时放置你的手柄和耳机，让一切触手可及，不再杂乱无章。对于你生活中的游戏玩家来说，这绝对是一份别具一格的礼物。",
-    "translationVerified": false,
+    "translationVerified": true,
     "raisonDesactivation": null,
-    "desactiveLe": null
+    "desactiveLe": null,
+    "translationVerifiedLe": "2026-12-02"
   }
 ]
