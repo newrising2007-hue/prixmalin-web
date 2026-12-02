@@ -2433,5 +2433,33 @@
     "raisonDesactivation": null,
     "desactiveLe": null,
     "translationVerifiedLe": "2026-12-02"
+  },
+  {
+    "actif": true,
+    "amazonUrl": "https://www.amazon.ca/dp/B07754PYFK?tag=prixmalin20-20",
+    "asin": "B07754PYFK",
+    "badge": "Nouveau",
+    "category": "claviers",
+    "dateAjout": "2026-12-02",
+    "image": "/images/products/razer-tartarus-v2-pave-jeu-programmable-gaucher.webp",
+    "lienVerifieLe": "2026-12-02",
+    "prix": "79.99",
+    "prixBarre": "114.99",
+    "prixVerifieLe": "2026-12-02",
+    "shortDescription": "Le Tartarus V2 est fait pour toi si tu veux garder la main gauche libre de toute action sans monopoliser un clavier complet. Ses 32 touches méka entièrement programmables — avec Hypershift pour doubler les commandes accessibles — te donnent un contrôle redoutable autant en gaming qu'en création. Le pavé directionnel à 8 voies ajoute des mouvements naturels et précis, pendant que le repose-poignet rembourré garde ta main confortable sur la durée. Et avec le RGB Razer Chroma synchronisé sur 16,8 millions de couleurs, ton setup brille exactement comme tu le veux.",
+    "slug": "razer-tartarus-v2-pave-jeu-programmable-gaucher",
+    "title": "Razer Tartarus V2 — Pavé de jeu programmable pour gaucher",
+    "title_ar": "Razer Tartarus V2 — لوحة ألعاب قابلة للبرمجة لمستخدمي اليد اليسرى",
+    "title_en": "Razer Tartarus V2 — Programmable gaming keypad for left-handed users",
+    "title_es": "Razer Tartarus V2 — Teclado de juego programable para zurdos",
+    "title_zh": "Razer Tartarus V2 — 左手专用可编程游戏控制面板",
+    "shortDescription_en": "The Tartarus V2 is made for you if you want to keep your left hand free from any action without monopolizing a full keyboard. Its 32 fully programmable méka keys — with Hypershift to double the accessible commands — give you formidable control in both gaming and creation. The 8-way directional pad adds natural and precise movement, while the padded wrist rest keeps your hand comfortable over time. And with Razer Chroma RGB synchronized across 16.8 million colors, your setup shines exactly how you want it.",
+    "shortDescription_es": "El Tartarus V2 es para ti si quieres mantener tu mano izquierda libre de cualquier acción sin monopolizar un teclado completo. Sus 32 teclas méka totalmente programables —con Hypershift para duplicar los comandos accesibles— te brindan un control formidable tanto en gaming como en creación. El pad direccional de 8 vías añade movimientos naturales y precisos, mientras que el reposamuñecas acolchado mantiene tu mano cómoda durante largos periodos. Y con Razer Chroma RGB sincronizado en 16,8 millones de colores, tu setup brilla exactamente como tú quieras.",
+    "shortDescription_ar": "إن Tartarus V2 مصمم لك إذا كنت ترغب في إبقاء يدك اليسرى حرة من أي إجراء دون الاستحواذ على لوحة مفاتيح كاملة. توفر لك مفاتيح méka الـ 32 القابلة للبرمجة بالكامل —مع تقنية Hypershift لمضاعفة الأوامر المتاحة— تحكماً هائلاً في كل من الألعاب والإبداع. تضيف لوحة الاتجاهات ذات الـ 8 اتجاهات حركات طبيعية ودقيقة، بينما يحافظ مسند المعصم المبطن على راحة يدك لفترات طويلة. ومع Razer Chroma RGB المتزامن عبر 16.8 مليون لون، سيتألق جهازك تماماً كما تريد.",
+    "shortDescription_zh": "如果你想在不占用完整键盘的情况下让左手保持灵活，Tartarus V2 是你的理想之选。其 32 个完全可编程的 méka 按键 —配合 Hypershift 功能可使可用指令翻倍— 在游戏和创作中都能为你提供强大的控制力。8 向方向键增加了自然且精准的移动感，而加厚软垫掌托则能确保长时间使用的舒适度。配合支持 1680 万色的 Razer Chroma RGB 同步技术，你的设备将呈现出你想要的绚丽光效。",
+    "translationVerified": false,
+    "translationVerifiedLe": "2026-12-02",
+    "raisonDesactivation": null,
+    "desactiveLe": null
   }
 ]
