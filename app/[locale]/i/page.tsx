@@ -3,7 +3,8 @@ import Link from "next/link";
 import { getAllIntentPages } from "@/lib/intent";
 
 export const metadata: Metadata = {
-  title: "Guides Gaming Canada — Meilleurs prix abonnements et cartes cadeaux | PrixMalin",
+  // 5 déc. 2026 — absolute : le template racine « %s | PrixMalin » doublait le suffixe
+  title: { absolute: "Guides Gaming Canada — Meilleurs prix abonnements et cartes cadeaux | PrixMalin" },
   description: "Tous nos guides prix pour Xbox, PlayStation et Nintendo au Canada. Abonnements Game Pass, PS Plus, Switch Online et cartes cadeaux en CAD.",
   alternates: {
     canonical: "https://prixmalin.ca/i",

@@ -70,14 +70,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     )
   );
 
-  const intentEntries: MetadataRoute.Sitemap = (intentPages as unknown as IntentPageItem[]).map((p) =>
-    buildEntry(
-      `/i/${String(p?.slug ?? "").trim()}`,
-      now,
-      "monthly",
-      0.75
-    )
-  );
+  // 5 déc. 2026 — /i/<slug> : le contenu principal (h1, intro, metaTitle) n'existe qu'en
+  // français ; les versions /en|es|ar|zh se canonicalisent sur la page FR (i/[slug]/page.tsx).
+  // Le sitemap annonce donc seulement fr + x-default, comme la page — avant, il annonçait
+  // 5 langues que la page démentait.
+  const intentEntries: MetadataRoute.Sitemap = (intentPages as unknown as IntentPageItem[]).map((p) => {
+    const url = `${SITE_URL}/i/${String(p?.slug ?? "").trim()}`;
+    return {
+      url,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.75,
+      alternates: { languages: { fr: url, "x-default": url } },
+    };
+  });
 
   return [...staticEntries, ...productEntries, ...intentEntries];
 }

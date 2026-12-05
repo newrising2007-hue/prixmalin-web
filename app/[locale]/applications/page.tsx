@@ -2,8 +2,21 @@ import Link from "next/link";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { getApp, appPath, LOCALES, type AppId, type Lang } from "@/lib/appRelease";
+import type { Metadata } from "next";
+import { buildAlternates, cleanMetaText } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ locale: string }> };
+
+// 5 déc. 2026 — SEO : titre/description dans la langue de la page + canonical auto-référent
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "applications" });
+  return {
+    title: cleanMetaText(t("titre")),
+    description: cleanMetaText(t("description")),
+    alternates: buildAlternates("/applications", locale),
+  };
+}
 
 /** Tailwind exige des classes litterales — pas de construction dynamique. */
 const CARDS: {

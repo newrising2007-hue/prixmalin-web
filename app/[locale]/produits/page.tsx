@@ -2,6 +2,19 @@ import { getAllProducts } from "@/lib/products";
 import { getTranslations } from "next-intl/server";
 import AdblockBanner from "@/components/AdblockBanner";
 import ProduitsClient from "@/components/ProduitsClient";
+import type { Metadata } from "next";
+import { buildAlternates, cleanMetaText } from "@/lib/seo";
+
+// 5 déc. 2026 — SEO : titre/description dans la langue de la page + canonical auto-référent
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "produits" });
+  return {
+    title: cleanMetaText(t("titre")),
+    description: cleanMetaText(t("description")),
+    alternates: buildAlternates("/produits", locale),
+  };
+}
 
 const CATEGORY_SLUGS = ["toutes","audio","souris","claviers","manettes","accessoires","chaises","ecrans","boitiers","video"];
 

@@ -6,17 +6,9 @@ export const siteUrl = "https://prixmalin.ca";
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
-alternates: {
-    canonical: siteUrl,
-    languages: {
-      "fr-CA": `${siteUrl}/fr`,
-      "en-CA": `${siteUrl}/en`,
-      "es-ES": `${siteUrl}/es`,
-      "ar-SA": `${siteUrl}/ar`,
-      "zh-CN": `${siteUrl}/zh`,
-      "x-default": `${siteUrl}/fr`, // Ta langue principale par défaut
-    },
-  },
+  // 5 déc. 2026 — plus d'`alternates` global : il était hérité par toutes les pages
+  // sans canonical propre (gaming, produits, applications…) qui se déclaraient alors
+  // doublons de l'accueil. Chaque page fournit le sien via buildAlternates() (lib/seo.ts).
 
   title: {
     default: "PrixMalin | Ta sélection de deals Gaming & Tech au Canada",
