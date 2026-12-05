@@ -59,7 +59,7 @@ export default async function PageBergerons({
 
           {/* Retour partenaires */}
           <a
-            href={`/${locale}`}
+            href={locale === "fr" ? "/" : `/${locale}`}
             className="self-end flex items-center gap-1 text-xs text-gray-400 hover:text-gray-600 transition-colors"
           >
             <span>←</span>

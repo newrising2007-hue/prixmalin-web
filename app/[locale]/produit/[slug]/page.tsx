@@ -140,7 +140,7 @@ export default async function ProductPage({ params, searchParams }: Props & { se
       />
 
       <div className="mb-6">
-        <a href={`/${locale}/produits${cat ? `?cat=${cat}` : ""}`} className="text-sm text-blue-700 hover:underline">{t("produits.retour")}</a>
+        <a href={`${locale === "fr" ? "" : `/${locale}`}/produits${cat ? `?cat=${cat}` : ""}`} className="text-sm text-blue-700 hover:underline">{t("produits.retour")}</a>
       </div>
       <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
         {/* Image (auto-cadrée) */}
