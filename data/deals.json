@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-11",
   "currency": "CAD",
   "items": [
     {
@@ -13,7 +13,7 @@
       "image": "/images/deals/xbox-game-pass-ultimate-3m.webp",
       "price": 77.99,
       "badge": "Populaire",
-      "actif": true,
+      "actif": false,
       "title_en": "Xbox Game Pass Ultimate — 3 months",
       "title_es": "Xbox Game Pass Ultimate — 3 meses",
       "title_ar": "Xbox Game Pass Ultimate — 3 أشهر",
@@ -22,7 +22,9 @@
       "description_es": "Acceso a cientos de juegos de Xbox y PC con EA Play incluido.",
       "description_ar": "الوصول إلى مئات ألعاب Xbox والكمبيوتر مع EA Play مدرج.",
       "description_zh": "畅玩数百款Xbox和PC游戏，含EA Play。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "xbox-game-pass-ultimate-1m",
@@ -34,7 +36,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M8WSRX9?tag=prixmalin20-20",
       "image": "/images/deals/xbox-game-pass-ultimate-1m.webp",
       "price": 25.99,
-      "actif": true,
+      "actif": false,
       "title_en": "Xbox Game Pass Ultimate — 1 month",
       "title_es": "Xbox Game Pass Ultimate — 1 mes",
       "title_ar": "Xbox Game Pass Ultimate — شهر واحد",
@@ -43,7 +45,9 @@
       "description_es": "Suscripción mensual Game Pass Ultimate para Xbox, PC y cloud gaming.",
       "description_ar": "اشتراك شهري Game Pass Ultimate لـ Xbox والكمبيوتر والألعاب السحابية.",
       "description_zh": "Xbox、PC和云游戏的月度Game Pass Ultimate订阅。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "xbox-gift-card-50",
@@ -55,7 +59,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M7JPPQ2?tag=prixmalin20-20",
       "image": "/images/deals/xbox-gift-card-50.webp",
       "price": 50,
-      "actif": true,
+      "actif": false,
       "title_en": "Xbox Gift Card — $50",
       "title_es": "Tarjeta de regalo Xbox — 50$",
       "title_ar": "بطاقة هدية Xbox — 50$",
@@ -64,7 +68,9 @@
       "description_es": "Tarjeta de regalo digital Xbox, válida en Microsoft Store.",
       "description_ar": "بطاقة هدية Xbox الرقمية، صالحة في متجر Microsoft.",
       "description_zh": "Xbox数字礼品卡，适用于Microsoft Store。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "xbox-gift-card-25",
@@ -76,7 +82,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M8NR5KM?tag=prixmalin20-20",
       "image": "/images/deals/xbox-gift-card-50.webp",
       "price": 25,
-      "actif": true,
+      "actif": false,
       "title_en": "Xbox Gift Card — $25",
       "title_es": "Tarjeta de regalo Xbox — 25$",
       "title_ar": "بطاقة هدية Xbox — 25$",
@@ -85,7 +91,9 @@
       "description_es": "Tarjeta de regalo digital Xbox, válida en Microsoft Store.",
       "description_ar": "بطاقة هدية Xbox الرقمية، صالحة في متجر Microsoft.",
       "description_zh": "Xbox数字礼品卡，适用于Microsoft Store。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "ps-plus-premium-12m",
@@ -139,7 +147,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B0CVQXMP3K?tag=prixmalin20-20",
       "image": "/images/deals/psn-gift-card-250.webp",
       "price": 250,
-      "actif": true,
+      "actif": false,
       "title_en": "PlayStation Store Card — $250",
       "title_es": "Tarjeta PlayStation Store — 250$",
       "title_ar": "بطاقة PlayStation Store — 250$",
@@ -148,7 +156,9 @@
       "description_es": "Agrega fondos a tu billetera PlayStation.",
       "description_ar": "أضف رصيداً إلى محفظة PlayStation الخاصة بك.",
       "description_zh": "为您的PlayStation钱包充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "psn-gift-card-200",
@@ -159,7 +169,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B0CVQYKNLF?tag=prixmalin20-20",
       "image": "/images/deals/psn-gift-card-200.webp",
       "price": 200,
-      "actif": true,
+      "actif": false,
       "title_en": "PlayStation Store Card — $200",
       "title_es": "Tarjeta PlayStation Store — 200$",
       "title_ar": "بطاقة PlayStation Store — 200$",
@@ -168,7 +178,9 @@
       "description_es": "Agrega fondos a tu billetera PlayStation.",
       "description_ar": "أضف رصيداً إلى محفظة PlayStation الخاصة بك.",
       "description_zh": "为您的PlayStation钱包充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "psn-gift-card-150",
@@ -179,7 +191,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B0CVQZ63ZB?tag=prixmalin20-20",
       "image": "/images/deals/psn-gift-card-150.webp",
       "price": 150,
-      "actif": true,
+      "actif": false,
       "title_en": "PlayStation Store Card — $150",
       "title_es": "Tarjeta PlayStation Store — 150$",
       "title_ar": "بطاقة PlayStation Store — 150$",
@@ -188,7 +200,9 @@
       "description_es": "Agrega fondos a tu billetera PlayStation.",
       "description_ar": "أضف رصيداً إلى محفظة PlayStation الخاصة بك.",
       "description_zh": "为您的PlayStation钱包充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "psn-gift-card-100",
@@ -200,7 +214,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08VLFW3M2?tag=prixmalin20-20",
       "image": "/images/deals/psn-gift-card-100.webp",
       "price": 100,
-      "actif": true,
+      "actif": false,
       "title_en": "PlayStation Store Card — $100",
       "title_es": "Tarjeta PlayStation Store — 100$",
       "title_ar": "بطاقة PlayStation Store — 100$",
@@ -209,7 +223,9 @@
       "description_es": "Agrega fondos a tu billetera PlayStation.",
       "description_ar": "أضف رصيداً إلى محفظة PlayStation الخاصة بك.",
       "description_zh": "为您的PlayStation钱包充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "psn-gift-card-50",
@@ -221,7 +237,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08VKP158Q?tag=prixmalin20-20",
       "image": "/images/deals/psn-gift-card-50.webp",
       "price": 50,
-      "actif": true,
+      "actif": false,
       "title_en": "PlayStation Store Card — $50",
       "title_es": "Tarjeta PlayStation Store — 50$",
       "title_ar": "بطاقة PlayStation Store — 50$",
@@ -230,7 +246,9 @@
       "description_es": "Agrega fondos a tu billetera PlayStation.",
       "description_ar": "أضف رصيداً إلى محفظة PlayStation الخاصة بك.",
       "description_zh": "为您的PlayStation钱包充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "psn-gift-card-25",
@@ -242,7 +260,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08VKM312K?tag=prixmalin20-20",
       "image": "/images/deals/psn-gift-card-25.webp",
       "price": 25,
-      "actif": true,
+      "actif": false,
       "title_en": "PlayStation Store Card — $25",
       "title_es": "Tarjeta PlayStation Store — 25$",
       "title_ar": "بطاقة PlayStation Store — 25$",
@@ -251,7 +269,9 @@
       "description_es": "Agrega fondos a tu billetera PlayStation.",
       "description_ar": "أضف رصيداً إلى محفظة PlayStation الخاصة بك.",
       "description_zh": "为您的PlayStation钱包充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-switch-online-12m",
@@ -263,7 +283,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08VKL6C5H?tag=prixmalin20-20",
       "image": "/images/deals/nintendo-switch-online-12m.webp",
       "price": 29.99,
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo Switch Online — 12 months",
       "title_es": "Nintendo Switch Online — 12 meses",
       "title_ar": "Nintendo Switch Online — 12 شهراً",
@@ -273,7 +293,9 @@
       "description_ar": "لعب متعدد اللاعبين مع مكتبة ألعاب NES وSNES وGame Boy الكلاسيكية.",
       "description_zh": "在线多人游戏，含NES、SNES和Game Boy复古游戏库。",
       "availability": "InStock",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-switch-online-expansion-12m",
@@ -286,7 +308,7 @@
       "image": "/images/deals/nintendo-switch-online-12m.webp",
       "price": 69.99,
       "badge": "Complet",
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo Switch Online + Expansion Pack — 12 months",
       "title_es": "Nintendo Switch Online + Expansion Pack — 12 meses",
       "title_ar": "Nintendo Switch Online + Expansion Pack — 12 شهراً",
@@ -296,7 +318,9 @@
       "description_ar": "الاشتراك الكامل + N64 وGBA ومحتوى DLC حصري مدرج.",
       "description_zh": "完整订阅 + N64、GBA及独家DLC。",
       "availability": "InStock",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-eshop-35",
@@ -308,7 +332,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M8LMGGD?tag=prixmalin20-20",
       "image": "/images/deals/nintendo-eshop-35.webp",
       "price": 35,
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo eShop Card — $35",
       "title_es": "Tarjeta Nintendo eShop — 35$",
       "title_ar": "بطاقة Nintendo eShop — 35$",
@@ -317,7 +341,9 @@
       "description_es": "Agrega fondos a tu cuenta Nintendo eShop.",
       "description_ar": "أضف رصيداً إلى حساب Nintendo eShop الخاص بك.",
       "description_zh": "为您的Nintendo eShop账户充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-eshop-20",
@@ -329,7 +355,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M8LLCPT?tag=prixmalin20-20",
       "image": "/images/deals/nintendo-eshop-20.webp",
       "price": 20,
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo eShop Card — $20",
       "title_es": "Tarjeta Nintendo eShop — 20$",
       "title_ar": "بطاقة Nintendo eShop — 20$",
@@ -338,7 +364,9 @@
       "description_es": "Agrega fondos a tu cuenta Nintendo eShop.",
       "description_ar": "أضف رصيداً إلى حساب Nintendo eShop الخاص بك.",
       "description_zh": "为您的Nintendo eShop账户充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "xbox-gift-card-15",
@@ -350,7 +378,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M8M74MH?tag=prixmalin20-20",
       "image": "/images/deals/xbox-gift-card-50.webp",
       "price": 15,
-      "actif": true,
+      "actif": false,
       "title_en": "Xbox Gift Card — $15",
       "title_es": "Tarjeta de regalo Xbox — 15$",
       "title_ar": "بطاقة هدية Xbox — 15$",
@@ -359,7 +387,9 @@
       "description_es": "Tarjeta de regalo digital Xbox, válida en Microsoft Store.",
       "description_ar": "بطاقة هدية Xbox الرقمية، صالحة في متجر Microsoft.",
       "description_zh": "Xbox数字礼品卡，适用于Microsoft Store。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-eshop-5",
@@ -371,7 +401,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M7HHPFM?tag=prixmalin20-20",
       "image": "/images/deals/nintendo-eshop-5.webp",
       "price": 5,
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo eShop Card — $5",
       "title_es": "Tarjeta Nintendo eShop — 5$",
       "title_ar": "بطاقة Nintendo eShop — 5$",
@@ -380,7 +410,9 @@
       "description_es": "Agrega fondos a tu cuenta Nintendo eShop.",
       "description_ar": "أضف رصيداً إلى حساب Nintendo eShop الخاص بك.",
       "description_zh": "为您的Nintendo eShop账户充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-eshop-10",
@@ -393,7 +425,7 @@
       "image": "/images/deals/nintendo-eshop-10.webp",
       "price": 10,
       "badge": "Populaire",
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo eShop Card — $10",
       "title_es": "Tarjeta Nintendo eShop — 10$",
       "title_ar": "بطاقة Nintendo eShop — 10$",
@@ -402,7 +434,9 @@
       "description_es": "Agrega fondos a tu cuenta Nintendo eShop.",
       "description_ar": "أضف رصيداً إلى حساب Nintendo eShop الخاص بك.",
       "description_zh": "为您的Nintendo eShop账户充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-eshop-25",
@@ -414,7 +448,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08M8SLQSR?tag=prixmalin20-20",
       "image": "/images/deals/nintendo-eshop-25.webp",
       "price": 25,
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo eShop Card — $25",
       "title_es": "Tarjeta Nintendo eShop — 25$",
       "title_ar": "بطاقة Nintendo eShop — 25$",
@@ -423,7 +457,9 @@
       "description_es": "Agrega fondos a tu cuenta Nintendo eShop.",
       "description_ar": "أضف رصيداً إلى حساب Nintendo eShop الخاص بك.",
       "description_zh": "为您的Nintendo eShop账户充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "nintendo-eshop-50",
@@ -435,7 +471,7 @@
       "affiliateUrl": "https://www.amazon.ca/dp/B08VKJMZ87?tag=prixmalin20-20",
       "image": "/images/deals/nintendo-eshop-50.webp",
       "price": 50,
-      "actif": true,
+      "actif": false,
       "title_en": "Nintendo eShop Card — $50",
       "title_es": "Tarjeta Nintendo eShop — 50$",
       "title_ar": "بطاقة Nintendo eShop — 50$",
@@ -444,7 +480,9 @@
       "description_es": "Agrega fondos a tu cuenta Nintendo eShop.",
       "description_ar": "أضف رصيداً إلى حساب Nintendo eShop الخاص بك.",
       "description_zh": "为您的Nintendo eShop账户充值。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "xbox-game-pass-essential-3-month-membership",
@@ -453,7 +491,7 @@
       "platform": "Xbox",
       "affiliateUrl": "https://www.amazon.ca/dp/B0CQN1HNSF?tag=prixmalin20-20",
       "image": "/images/deals/xbox-game-pass-essential-3-month-membership.webp",
-      "actif": true,
+      "actif": false,
       "price": 34.99,
       "badge": "Populaire",
       "type": "abonnement",
@@ -465,7 +503,9 @@
       "description_es": "Acceso a una selección de juegos gratuitos y descuentos exclusivos.",
       "description_ar": "الوصول إلى مجموعة من الألعاب المجانية والخصومات الحصرية.",
       "description_zh": "访问精选免费游戏和独家折扣。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     },
     {
       "slug": "xbox-game-pass-essential-1-month-membership",
@@ -474,7 +514,7 @@
       "platform": "Xbox",
       "affiliateUrl": "https://www.amazon.ca/dp/B0CQMWMZL2?tag=prixmalin20-20",
       "image": "/images/deals/xbox-game-pass-essential-1-month-membership.webp",
-      "actif": true,
+      "actif": false,
       "price": 13.99,
       "badge": "Populaire",
       "type": "abonnement",
@@ -486,7 +526,9 @@
       "description_es": "Acceso a una selección de juegos gratuitos y descuentos exclusivos.",
       "description_ar": "الوصول إلى مجموعة من الألعاب المجانية والخصومات الحصرية.",
       "description_zh": "访问精选免费游戏和独家折扣。",
-      "prixVerifieLe": "2026-12-09"
+      "prixVerifieLe": "2026-12-09",
+      "raisonDesactivation": "lien_mort",
+      "desactiveLe": "2026-12-11"
     }
   ]
 }
