@@ -2557,5 +2557,33 @@
     "couponType": null,
     "prime": false,
     "reconditionne": false
+  },
+  {
+    "actif": true,
+    "amazonUrl": "https://www.amazon.ca/dp/B0CSJPDYDN?tag=prixmalin20-20",
+    "asin": "B0CSJPDYDN",
+    "badge": "Nouveau",
+    "category": "video",
+    "dateAjout": "2026-12-13",
+    "image": "/images/products/elgato-4k-pro-carte-capture-interne-pcie.webp",
+    "lienVerifieLe": "2026-12-13",
+    "prix": "389.99",
+    "prixBarre": null,
+    "prixVerifieLe": "2026-12-13",
+    "shortDescription": "Tu veux streamer et jouer sans compromis ? La 4K Pro s'installe directement dans ton PC et te permet de capturer l'action en 4K60 HDR10, pendant que ton jeu tourne en passthrough 8K60 — aucune perte de qualité, aucun sacrifice. Grâce au HDMI 2.1 et à la prise en charge du VRR, tu dis adieu aux déchirures d'écran et tu profites d'une image parfaitement fluide, même à 1080p240. Compatible avec OBS, Streamlabs, Twitch Studio et bien d'autres, c'est l'outil idéal pour le créateur de contenu qui refuse de choisir entre performance et qualité de diffusion.",
+    "slug": "elgato-4k-pro-carte-capture-interne-pcie",
+    "title": "Elgato 4K Pro — Carte de capture interne PCIe",
+    "title_ar": "Elgato 4K Pro — بطاقة التقاط داخلية PCIe",
+    "title_en": "Elgato 4K Pro — PCIe internal capture card",
+    "title_es": "Elgato 4K Pro — Tarjeta de captura interna PCIe",
+    "title_zh": "Elgato 4K Pro — PCIe 内置采集卡",
+    "shortDescription_en": "Want to stream and play without compromise? The 4K Pro installs directly into your PC and allows you to capture action in 4K60 HDR10, while your game runs in 8K60 passthrough — no loss of quality, no sacrifice. Thanks to HDMI 2.1 and VRR support, say goodbye to screen tearing and enjoy a perfectly smooth image, even at 1080p240. Compatible with OBS, Streamlabs, Twitch Studio, and many others, it is the ideal tool for content creators who refuse to choose between performance and streaming quality.",
+    "shortDescription_es": "¿Quieres transmitir y jugar sin compromisos? La 4K Pro se instala directamente en tu PC y te permite capturar la acción en 4K60 HDR10, mientras tu juego funciona en passthrough 8K60 — sin pérdida de calidad, sin sacrificios. Gracias al HDMI 2.1 y al soporte VRR, dile adiós al screen tearing y disfruta de una imagen perfectamente fluida, incluso a 1080p240. Compatible con OBS, Streamlabs, Twitch Studio y muchos otros, es la herramienta ideal para el creador de contenido que se niega a elegir entre rendimiento y calidad de transmisión.",
+    "shortDescription_ar": "هل تريد البث واللعب دون تنازلات؟ يتم تثبيت 4K Pro مباشرة في جهاز PC الخاص بك وتسمح لك بالتقاط الحركة بدقة 4K60 HDR10، بينما تعمل لعبتك بنظام passthrough 8K60 — لا فقدان في الجودة، ولا تضحيات. بفضل HDMI 2.1 ودعم VRR، قل وداعًا لتمزق الشاشة واستمتع بصورة سلسة تمامًا، حتى بدقة 1080p240. متوافق مع OBS و Streamlabs و Twitch Studio والعديد من البرامج الأخرى، وهي الأداة المثالية لصانع المحتوى الذي يرفض الاختيار بين الأداء وجودة البث.",
+    "shortDescription_zh": "想要兼顾直播与游戏且不妥协吗？4K Pro 可直接安装在您的 PC 中，让您能够以 4K60 HDR10 捕捉精彩画面，同时游戏以 8K60 passthrough 模式运行 —— 无质量损失，无需任何牺牲。得益于 HDMI 2.1 和对 VRR 的支持，您可以告别画面撕裂，即使在 1080p240 下也能享受完美流畅的图像。兼容 OBS、Streamlabs、Twitch Studio 等多种软件，是拒绝在性能与直播质量之间做选择的内容创作者的理想工具。",
+    "raisonDesactivation": null,
+    "desactiveLe": null,
+    "translationVerified": true,
+    "translationVerifiedLe": "2026-12-13"
   }
 ]
