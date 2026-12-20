@@ -17,6 +17,8 @@ const HREFLANG_MAP: Record<string, string> = {
 };
 
 function urlForLocale(basePath: string, locale: string): string {
+  // 20 déc. 2026 — accueil : /en et non /en/ (la barre finale redirige en 308).
+  if (locale && basePath === "/") return `${SITE_URL}/${locale}`;
   return locale ? `${SITE_URL}/${locale}${basePath}` : `${SITE_URL}${basePath}`;
 }
 

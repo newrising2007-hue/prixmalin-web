@@ -6,6 +6,7 @@ import { getProductBySlug, getAllProductSlugs, type Product } from "@/lib/produc
 import { buildAmazonLink } from "@/lib/affiliate";
 import { fmtPrix, fmtCoupon } from "@/lib/prix";
 import { absoluteUrl } from "@/lib/site";
+import { marqueDuTitre } from "@/lib/marque";
 import { routing } from "@/i18n/routing";
 
 type Props = {
@@ -106,6 +107,8 @@ export default async function ProductPage({ params, searchParams }: Props & { se
     ? new Date(product.prixVerifieLe + "T12:00:00").toLocaleDateString(locale, { year: "numeric", month: "long", day: "numeric" })
     : null;
 
+  const marque = marqueDuTitre(product.title);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -115,18 +118,21 @@ export default async function ProductPage({ params, searchParams }: Props & { se
     category: product.category ?? "gaming",
     ...(imageSrc ? { image: absoluteUrl(imageSrc) } : {}),
     ...(product.asin ? { sku: product.asin } : {}),
+    ...(marque ? { brand: { "@type": "Brand", name: marque } } : {}),
     // Sans prix, pas d'offre : une offre sans prix est une erreur critique pour Google.
+    // 20 déc. 2026 — AggregateOffer et non Offer : PrixMalin est un site affilié (l'achat
+    // se fait chez Amazon). Google réserve les « Fiches de marchand » (Offer) aux pages où
+    // l'on achète directement ; AggregateOffer garde le prix dans les « Extraits de produits ».
     ...(prix
       ? {
           offers: {
-            "@type": "Offer",
+            "@type": "AggregateOffer",
             url: affiliateUrl,
-            price: prix,
+            lowPrice: prix,
+            highPrice: prix,
+            offerCount: 1,
             priceCurrency: "CAD",
             availability: "https://schema.org/InStock",
-            itemCondition: product.reconditionne
-              ? "https://schema.org/RefurbishedCondition"
-              : "https://schema.org/NewCondition",
           },
         }
       : {}),

@@ -203,13 +203,21 @@ export default async function IntentPageRoute({ params }: PageProps) {
           name: primary.title,
           image: primary.image ? `${BASE_URL}${primary.image}` : undefined,
           brand: primary.vendor ? { "@type": "Brand", name: primary.vendor } : undefined,
-          offers: {
-            "@type": "Offer",
-            url: primary.affiliateUrl,
-            priceCurrency: primary.currency ?? "CAD",
-            ...(primary.price ? { price: String(primary.price) } : {}),
-            availability: "https://schema.org/InStock",
-          },
+          // 20 déc. 2026 — AggregateOffer : site affilié, hors « Fiches de marchand » (voir produit/[slug]).
+          // Sans prix, pas d'offre (lowPrice est obligatoire).
+          ...(primary.price
+            ? {
+                offers: {
+                  "@type": "AggregateOffer",
+                  url: primary.affiliateUrl,
+                  priceCurrency: primary.currency ?? "CAD",
+                  lowPrice: String(primary.price),
+                  highPrice: String(primary.price),
+                  offerCount: 1,
+                  availability: "https://schema.org/InStock",
+                },
+              }
+            : {}),
         }
       : null;
 
