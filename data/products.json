@@ -2580,5 +2580,33 @@
     "desactiveLe": null,
     "translationVerified": true,
     "translationVerifiedLe": "2026-12-22"
+  },
+  {
+    "actif": true,
+    "amazonUrl": "https://www.amazon.ca/dp/B0FWS7DLLJ?tag=prixmalin20-20",
+    "asin": "B0FWS7DLLJ",
+    "badge": "Nouveau",
+    "category": "boitiers",
+    "dateAjout": "2026-12-25",
+    "image": "/images/products/msi-pano-130r-mlg-edition-boitier-atx-gaming-rgb-rouge.webp",
+    "lienVerifieLe": "2026-12-25",
+    "prix": "209.97",
+    "prixBarre": "279.99",
+    "prixVerifieLe": "2026-12-25",
+    "shortDescription": "Le PANO 130R MLG Edition de MSI, en rouge, est fait pour ceux qui veulent un setup aussi beau que performant. Son panneau en verre trempé à 270 degrés expose tes composants sous toutes leurs coutures, pendant que les 4 ventilateurs ARGB à pales inversées pré-installés mettent la lumière en valeur sans obstacle. Compatible cartes mères Back-Connect PROJECT ZERO, il simplifie radicalement la gestion des câbles pour un intérieur ultra propre. Avec un support de refroidissement liquide jusqu'à 360 mm, jusqu'à 10 ventilateurs et des filtres à poussière magnétiques amovibles, il est taillé pour une ventilation sérieuse autant que pour l'esthétique.",
+    "slug": "msi-pano-130r-mlg-edition-boitier-atx-gaming-rgb-rouge",
+    "title": "MSI PANO 130R MLG Edition — Boîtier ATX gaming RGB",
+    "title_ar": "MSI PANO 130R MLG Edition — هيكل ألعاب ATX مع إضاءة RGB",
+    "title_en": "MSI PANO 130R MLG Edition — RGB gaming ATX case",
+    "title_es": "MSI PANO 130R MLG Edition — Caja gaming ATX con RGB",
+    "title_zh": "MSI PANO 130R MLG Edition — RGB电竞ATX机箱",
+    "shortDescription_en": "The MSI PANO 130R MLG Edition in red is designed for those who want a setup that is as beautiful as it is high-performing. Its 270-degree tempered glass panel showcases your components from every angle, while the 4 pre-installed reverse-blade ARGB fans highlight the lighting without obstruction. Compatible with PROJECT ZERO Back-Connect motherboards, it radically simplifies cable management for an ultra-clean interior. Featuring support for liquid cooling up to 360 mm, up to 10 fans, and removable magnetic dust filters, it is built for serious ventilation as much as for aesthetics.",
+    "shortDescription_es": "El MSI PANO 130R MLG Edition en rojo está diseñado para quienes buscan un setup tan estético como potente. Su panel de vidrio templado de 270 grados muestra tus componentes desde todos los ángulos, mientras que los 4 ventiladores ARGB de aspas invertidas preinstalados resaltan la iluminación sin obstáculos. Compatible con placas base PROJECT ZERO Back-Connect, simplifica radicalmente la gestión de cables para un interior ultra limpio. Con soporte para refrigeración líquida de hasta 360 mm, hasta 10 ventiladores y filtros de polvo magnéticos extraíbles, está diseñado tanto para una ventilación seria como para la estética.",
+    "shortDescription_ar": "تم تصميم MSI PANO 130R MLG Edition باللون الأحمر لأولئك الذين يريدون إعداداً جميلاً بقدر ما هو قوي. يعرض لوح الزجاج المقسّى بزاوية 270 درجة مكوناتك من جميع الجوانب، بينما تبرز مراوح ARGB الـ 4 ذات الشفرات المعكوسة والمثبتة مسبقاً الإضاءة دون أي عوائق. متوافق مع لوحات الأم PROJECT ZERO Back-Connect، مما يسهل إدارة الكابلات بشكل جذري للحصول على تصميم داخلي نظيف للغاية. مع دعم للتبريد السائل حتى 360 mm، وما يصل إلى 10 مراوح وفلاتر غبار مغناطيسية قابلة للإزالة، فهو مصمم للتهوية القوية والجمالية في آن واحد.",
+    "shortDescription_zh": "红色的 MSI PANO 130R MLG Edition 专为追求美观与性能兼备的玩家打造。其 270 度钢化玻璃侧板让您的组件全方位展示，而预装的 4 个反叶 ARGB 风扇则能无障碍地彰显灯效。兼容 PROJECT ZERO Back-Connect 背插式主板，彻底简化走线管理，实现极致整洁的内部空间。支持高达 360 mm 的水冷散热、最多 10 个风扇位以及可拆卸磁吸防尘网，兼顾强劲散热与卓越美学。",
+    "raisonDesactivation": null,
+    "desactiveLe": null,
+    "translationVerified": true,
+    "translationVerifiedLe": "2026-12-25"
   }
 ]
